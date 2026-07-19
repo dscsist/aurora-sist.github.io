@@ -1,5 +1,5 @@
 "use client";
-import React, { useId, useState, useEffect } from "react";
+import React, { useId, useMemo, useEffect, useState } from "react";
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import { cn } from "@/lib/utils";
@@ -55,6 +55,7 @@ export const SparklesCore = (props) => {
               enable: false,
               zIndex: 1,
             },
+
             fpsLimit: 120,
             interactivity: {
               events: {

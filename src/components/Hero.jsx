@@ -1,23 +1,108 @@
-import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { AuroraBackground } from './ui/aurora-background.jsx';
-import { SparklesCore } from './ui/sparkles.jsx';
-import { ShootingStars } from './ui/shooting-stars.jsx';
-import { StarsBackground } from './ui/stars-background.jsx';
+import { SparklesCore } from './ui/sparkles';
+import { ShootingStars } from './ui/shooting-stars';
+import { StarsBackground } from './ui/stars-background';
+import { BackgroundLines } from './ui/background-lines';
+import { AuroraBackground } from './ui/aurora-background';
+
+
+/* ── Beautiful CSS-driven Aurora Wave ──────────────────────── */
+// Instead of a rigid canvas, we use a sweeping SVG/CSS wave for the "aurora converging at the bottom center"
+function AuroraWave() {
+  return (
+    <div style={{
+      position: 'absolute',
+      inset: 0,
+      zIndex: 1,
+      overflow: 'hidden',
+      pointerEvents: 'none',
+    }}>
+      <motion.div
+        animate={{
+          scale: [1, 1.2, 1],
+          y: ['0%', '10%', '0%'],
+          opacity: [0.6, 0.9, 0.6],
+        }}
+        transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
+        style={{
+          position: 'absolute',
+          bottom: '-30%', left: '50%',
+          transform: 'translateX(-50%)',
+          width: '120vw',
+          height: '80vh',
+          background: 'radial-gradient(ellipse at bottom center, rgba(66, 133, 244, 0.6) 0%, rgba(138, 43, 226, 0.4) 40%, transparent 70%)',
+          filter: 'blur(100px)',
+        }}
+      />
+      <motion.div
+        animate={{
+          rotate: [0, 10, -10, 0],
+          scale: [1, 1.3, 1],
+        }}
+        transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut' }}
+        style={{
+          position: 'absolute',
+          bottom: '-10%', left: '30%',
+          width: '80vw',
+          height: '60vh',
+          background: 'radial-gradient(ellipse at center, rgba(0, 255, 200, 0.2) 0%, transparent 60%)',
+          filter: 'blur(80px)',
+          transformOrigin: 'bottom center',
+        }}
+      />
+    </div>
+  );
+}
 
 /* ── Hero Section ──────────────────────────────────────────── */
 export default function Hero() {
   return (
     <AuroraBackground 
-      id="home"
-      className="bg-[#02040A] dark:bg-[#02040A]"
+      showRadialGradient={false}
+      className="bg-transparent !min-h-[100vh]"
     >
-      {/* Background Starry Sky from Aceternity */}
-      <StarsBackground />
-      <ShootingStars />
+      <section id="home" style={{ 
+        position: 'relative', 
+        minHeight: '100vh', 
+        display: 'flex', 
+        alignItems: 'center', 
+        justifyContent: 'center', 
+        overflow: 'hidden',
+      }}>
+        {/* Subtle base dark overlay (so aurora is visible but not too bright) */}
+        <div style={{
+          position: 'absolute',
+          inset: 0,
+          zIndex: 1,
+          background: 'radial-gradient(circle at top center, rgba(2, 4, 10, 0.7) 0%, rgba(2, 4, 10, 0.9) 60%, #02040A 100%)',
+        }} />
+        
+        {/* Aurora Wave (on top of animated AuroraBackground) */}
+        <div style={{ position: 'absolute', inset: 0, zIndex: 2 }}>
+          <AuroraWave />
+        </div>
+      
+      {/* Stars Background */}
+      <div style={{ position: 'absolute', inset: 0, zIndex: 2, opacity: 0.85 }}>
+        <StarsBackground className="absolute inset-0 pointer-events-none" />
+      </div>
+      
+      {/* Shooting Stars */}
+      <div style={{ position: 'absolute', inset: 0, zIndex: 3 }}>
+        <ShootingStars 
+          className="absolute inset-0 pointer-events-none"
+          starColor="#FFFFFF"
+          trailColor="#4285F4"
+        />
+      </div>
+      
+      {/* Background Lines */}
+      <div style={{ position: 'absolute', inset: 0, zIndex: 4, opacity: 0.45 }}>
+        <BackgroundLines className="absolute inset-0 pointer-events-none bg-transparent" />
+      </div>
 
       {/* Content */}
-      <div style={{ position: 'relative', zIndex: 10, textAlign: 'center', padding: '0 1.5rem', maxWidth: '1000px', margin: '0 auto', paddingTop: '4rem' }}>
+      <div style={{ position: 'relative', zIndex: 10, textAlign: 'center', padding: '0 1.5rem', maxWidth: '1000px', margin: '0 auto', paddingTop: '4rem', width: '100%' }}>
         
         {/* Reduced size GDSC tag */}
         <motion.div
@@ -52,46 +137,50 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
-          className="relative"
+          style={{ position: 'relative' }}
         >
           <div style={{ fontSize: 'clamp(0.85rem, 2vw, 1.1rem)', fontWeight: 700, letterSpacing: '0.2em', color: 'rgba(255,255,255,0.7)', textTransform: 'uppercase', marginBottom: '0.75rem' }}>
             Organizes A 6-Hour Hackathon
           </div>
 
-          <h1 style={{
-            fontSize: 'clamp(3.5rem, 10vw, 8rem)',
-            fontWeight: 900,
-            letterSpacing: '-0.04em',
-            lineHeight: 1,
-            color: '#FFFFFF',
-            whiteSpace: 'nowrap', // Forces AURORA '26 to a single line
-            background: 'linear-gradient(180deg, #FFFFFF 20%, #A5F3FC 100%)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            textShadow: '0 0 80px rgba(0, 188, 212, 0.4)',
-            marginBottom: '0.5rem',
-            position: 'relative',
-            zIndex: 10
-          }}>
-            AURORA '26
-          </h1>
-
-          {/* Aceternity Sparkles layered behind the AI FOR HUMANITY text, below AURORA '26 */}
-          <div className="w-full absolute inset-0 h-full mt-[100px] pointer-events-none">
-            <SparklesCore
-              id="tsparticlesfullpage"
-              background="transparent"
-              minSize={0.6}
-              maxSize={2}
-              particleDensity={80}
-              className="w-full h-[150px]"
-              particleColor="#FFFFFF"
-            />
+          <div style={{ position: 'relative', display: 'inline-flex', flexDirection: 'column', alignItems: 'stretch', width: 'fit-content', maxWidth: '100%', margin: '0 auto' }}>
+            <h1 style={{
+              fontSize: 'clamp(3.5rem, 10vw, 8rem)',
+              fontWeight: 900,
+              letterSpacing: '-0.04em',
+              lineHeight: 1,
+              color: '#FFFFFF',
+              whiteSpace: 'nowrap', // Forces AURORA '26 to a single line
+              background: 'linear-gradient(180deg, #FFFFFF 20%, #A5F3FC 100%)',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              textShadow: '0 0 80px rgba(0, 188, 212, 0.4)',
+              marginBottom: '0.5rem',
+              display: 'block',
+            }}>
+              AURORA '26
+            </h1>
+            
+            {/* Sparkle line follows the title width responsively */}
+            <div className="relative mx-auto my-2 h-12 w-full max-w-full">
+              <div className="absolute inset-x-0 top-1/2 h-[2px] -translate-y-1/2 bg-gradient-to-r from-transparent via-indigo-500 to-transparent blur-sm" />
+              <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-gradient-to-r from-transparent via-indigo-500 to-transparent" />
+              <div className="absolute inset-x-[28%] top-1/2 h-[5px] -translate-y-1/2 bg-gradient-to-r from-transparent via-sky-500 to-transparent blur-sm" />
+              <div className="absolute inset-x-[28%] top-1/2 h-px -translate-y-1/2 bg-gradient-to-r from-transparent via-sky-500 to-transparent" />
+              <SparklesCore
+                background="transparent"
+                minSize={0.4}
+                maxSize={1}
+                particleDensity={1200}
+                className="h-full w-full"
+                particleColor="#FFFFFF"
+              />
+            </div>
           </div>
 
           <div style={{
             display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '16px',
-            marginBottom: '2rem', position: 'relative', zIndex: 10
+            marginBottom: '2rem',
           }}>
              <div style={{
                 fontSize: 'clamp(1rem, 3vw, 1.8rem)',
@@ -120,9 +209,7 @@ export default function Hero() {
             lineHeight: 1.7,
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
-            fontWeight: 600,
-            position: 'relative',
-            zIndex: 10
+            fontWeight: 600
           }}
         >
           BUILD FOR HUMANITY. BUILD FOR IMPACT. BUILD THE FUTURE.
@@ -133,7 +220,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4, ease: "easeOut" }}
-          style={{ display: 'flex', gap: '1.25rem', justifyContent: 'center', flexWrap: 'wrap', position: 'relative', zIndex: 10 }}
+          style={{ display: 'flex', gap: '1.25rem', justifyContent: 'center', flexWrap: 'wrap' }}
         >
           <a
             href="#register"
@@ -176,6 +263,6 @@ export default function Hero() {
           </a>
         </motion.div>
       </div>
-    </AuroraBackground>
+    </section>
   );
 }
