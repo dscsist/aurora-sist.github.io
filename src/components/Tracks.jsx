@@ -1,6 +1,14 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 
+const fadeUp = {
+  hidden: { opacity: 0, y: 40 },
+  visible: (i = 0) => ({
+    opacity: 1, y: 0,
+    transition: { duration: 0.7, delay: i * 0.15, ease: [0.16, 1, 0.3, 1] },
+  }),
+};
+
 const tracks = [
   {
     icon: 'health_and_safety',
@@ -65,13 +73,13 @@ export default function Tracks() {
         {/* Liquid Glass Bento Layout for Tracks */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(12, 1fr)',
-          gap: '1.5rem',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+          gap: '2rem',
         }}>
-          {tracks.map((track) => (
+          {tracks.map((track, i) => (
             <motion.div
               key={track.title}
-              variants={fadeUp} custom={track.delay} initial="hidden" animate={inView ? 'visible' : 'hidden'}
+              variants={fadeUp} custom={i} initial="hidden" animate={inView ? 'visible' : 'hidden'}
               className="liquid-glass-3d"
               style={{
                 padding: '2.5rem',
