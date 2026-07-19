@@ -9,10 +9,10 @@ export const AuroraBackground = ({
   ...props
 }) => {
   return (
-    <main>
+    <main className="w-full min-h-[100vh]">
       <div
         className={cn(
-          "transition-bg relative flex min-h-[100vh] flex-col items-center justify-center bg-zinc-50 text-slate-950 dark:bg-zinc-900",
+          "transition-bg relative flex min-h-[100vh] w-full flex-col items-center justify-center bg-zinc-50 text-slate-950 dark:bg-zinc-900",
           className,
         )}
         {...props}

@@ -59,9 +59,9 @@ export default function Hero() {
   return (
     <AuroraBackground 
       showRadialGradient={false}
-      className="bg-transparent !min-h-[100vh]"
+      className="bg-transparent !min-h-[100vh] dark w-full"
     >
-      <section id="home" style={{ 
+      <section id="home" className="w-full" style={{ 
         position: 'relative', 
         minHeight: '100vh', 
         display: 'flex', 
@@ -74,7 +74,7 @@ export default function Hero() {
           position: 'absolute',
           inset: 0,
           zIndex: 1,
-          background: 'radial-gradient(circle at top center, rgba(2, 4, 10, 0.7) 0%, rgba(2, 4, 10, 0.9) 60%, #02040A 100%)',
+          background: 'radial-gradient(circle at top center, rgba(2, 4, 10, 0.4) 0%, rgba(2, 4, 10, 0.7) 60%, #02040A 100%)',
         }} />
         
         {/* Aurora Wave (on top of animated AuroraBackground) */}
@@ -264,5 +264,6 @@ export default function Hero() {
         </motion.div>
       </div>
     </section>
+  </AuroraBackground>
   );
 }
