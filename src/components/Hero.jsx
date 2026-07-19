@@ -16,6 +16,7 @@ function AuroraWave() {
       zIndex: 1,
       overflow: 'hidden',
       pointerEvents: 'none',
+      willChange: 'auto',
     }}>
       <motion.div
         animate={{
@@ -32,6 +33,8 @@ function AuroraWave() {
           height: '80vh',
           background: 'radial-gradient(ellipse at bottom center, rgba(66, 133, 244, 0.6) 0%, rgba(138, 43, 226, 0.4) 40%, transparent 70%)',
           filter: 'blur(100px)',
+          willChange: 'transform, opacity',
+          backfaceVisibility: 'hidden',
         }}
       />
       <motion.div
@@ -48,6 +51,8 @@ function AuroraWave() {
           background: 'radial-gradient(ellipse at center, rgba(0, 255, 200, 0.2) 0%, transparent 60%)',
           filter: 'blur(80px)',
           transformOrigin: 'bottom center',
+          willChange: 'transform',
+          backfaceVisibility: 'hidden',
         }}
       />
     </div>
