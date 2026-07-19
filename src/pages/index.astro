@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.jsx';
+import Hero from '../components/Hero.jsx';
+import About from '../components/About.jsx';
+import Stats from '../components/Stats.jsx';
+import Tracks from '../components/Tracks.jsx';
+import Timeline from '../components/Timeline.jsx';
+import Teams from '../components/Teams.jsx';
+import Prizes from '../components/Prizes.jsx';
+import Register from '../components/Register.jsx';
+import FAQ from '../components/FAQ.jsx';
+import Speakers from '../components/Speakers.jsx';
+import Footer from '../components/Footer.jsx';
+---
+
+<Layout>
+  <Navbar client:load />
+  <Hero client:load />
+  <About client:visible />
+  <Stats client:visible />
+  <Tracks client:visible />
+  <Timeline client:visible />
+  <Teams client:visible />
+  <Speakers client:visible />
+  <Prizes client:visible />
+  <Register client:visible />
+  <FAQ client:visible />
+  <Footer client:load />
+</Layout>
