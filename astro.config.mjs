@@ -3,7 +3,7 @@ import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://aurorasist.githubpages.dev',
+  site: 'https://aurora-sist.github.io',
   base: '/',
   integrations: [react()],
   vite: {
