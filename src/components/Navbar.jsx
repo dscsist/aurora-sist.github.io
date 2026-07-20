@@ -37,15 +37,7 @@ export default function Navbar() {
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         {/* Logo */}
         <a href="#home" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
-          {/* GDG Logo */}
-          <svg width="32" height="32" viewBox="0 0 100 100" fill="none">
-            <circle cx="50" cy="50" r="48" stroke="#4285F4" strokeWidth="4" fill="rgba(66,133,244,0.1)"/>
-            <path d="M28 50 A22 22 0 0 1 72 50" stroke="#EA4335" strokeWidth="8" strokeLinecap="round" fill="none"/>
-            <path d="M28 50 A22 22 0 0 0 72 50" stroke="#34A853" strokeWidth="8" strokeLinecap="round" fill="none"/>
-            <circle cx="50" cy="50" r="8" fill="#FBBC05"/>
-            <circle cx="28" cy="50" r="6" fill="#4285F4"/>
-            <circle cx="72" cy="50" r="6" fill="#4285F4"/>
-          </svg>
+          <img src="/gdsc-logo.png" alt="GDSC Logo" style={{ width: '64px', height: '64px', objectFit: 'contain', imageRendering: '-webkit-optimize-contrast', imageRendering: 'crisp-edges' }} />
           <div>
             <div style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800, fontSize: '1.1rem', letterSpacing: '-0.02em', background: 'linear-gradient(135deg, #ffffff, #64B5F6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text', lineHeight: 1.1 }}>
               AURORA '26

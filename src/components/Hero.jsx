@@ -124,15 +124,7 @@ export default function Hero() {
             color: 'rgba(255,255,255,0.85)',
             textTransform: 'uppercase'
           }}>
-            {/* Small GDG Logo */}
-            <svg width="14" height="14" viewBox="0 0 100 100" fill="none">
-              <circle cx="50" cy="50" r="48" stroke="#4285F4" strokeWidth="6"/>
-              <path d="M28 50 A22 22 0 0 1 72 50" stroke="#EA4335" strokeWidth="12" strokeLinecap="round" fill="none"/>
-              <path d="M28 50 A22 22 0 0 0 72 50" stroke="#34A853" strokeWidth="12" strokeLinecap="round" fill="none"/>
-              <circle cx="50" cy="50" r="8" fill="#FBBC05"/>
-              <circle cx="28" cy="50" r="6" fill="#4285F4"/>
-              <circle cx="72" cy="50" r="6" fill="#4285F4"/>
-            </svg>
+            <img src="/gdsc-logo.png" alt="GDSC Logo" style={{ width: '48px', height: '48px', objectFit: 'contain', imageRendering: '-webkit-optimize-contrast', imageRendering: 'crisp-edges' }} />
             Developer Student Club • Sathyabama
           </div>
         </motion.div>
