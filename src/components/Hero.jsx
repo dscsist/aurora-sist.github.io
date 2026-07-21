@@ -107,7 +107,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div style={{ position: 'relative', zIndex: 10, textAlign: 'center', padding: '0 1.5rem', maxWidth: '1000px', margin: '0 auto', paddingTop: '4rem', width: '100%' }}>
+      <div className="hero-content" style={{ position: 'relative', zIndex: 10, textAlign: 'center', padding: '0 1.5rem', maxWidth: '1000px', margin: '0 auto', paddingTop: '4rem', width: '100%' }}>
         
         {/* Reduced size GDSC tag */}
         <motion.div
@@ -116,7 +116,7 @@ export default function Hero() {
           transition={{ duration: 0.6, ease: "easeOut" }}
           style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', marginBottom: '2.5rem' }}
         >
-          <div className="liquid-glass-3d" style={{
+          <div className="liquid-glass-3d hero-badge" style={{
             display: 'inline-flex', alignItems: 'center', gap: '8px',
             padding: '6px 16px',
             borderRadius: '9999px',
@@ -125,7 +125,7 @@ export default function Hero() {
             textTransform: 'uppercase'
           }}>
             <img src="/gdsc-logo.png" alt="GDSC Logo" style={{ width: '48px', height: '48px', objectFit: 'contain', imageRendering: '-webkit-optimize-contrast', imageRendering: 'crisp-edges' }} />
-            Developer Student Club • Sathyabama
+            <span className="hero-badge-text">Developer Student Club • Sathyabama</span>
           </div>
         </motion.div>
 
@@ -142,12 +142,11 @@ export default function Hero() {
 
           <div style={{ position: 'relative', display: 'inline-flex', flexDirection: 'column', alignItems: 'stretch', width: 'fit-content', maxWidth: '100%', margin: '0 auto' }}>
             <h1 style={{
-              fontSize: 'clamp(3.5rem, 10vw, 8rem)',
+              fontSize: 'clamp(2.8rem, 10vw, 8rem)',
               fontWeight: 900,
               letterSpacing: '-0.04em',
               lineHeight: 1,
               color: '#FFFFFF',
-              whiteSpace: 'nowrap', // Forces AURORA '26 to a single line
               background: 'linear-gradient(180deg, #FFFFFF 20%, #A5F3FC 100%)',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
@@ -217,6 +216,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4, ease: "easeOut" }}
+          className="hero-cta-group"
           style={{ display: 'flex', gap: '1.25rem', justifyContent: 'center', flexWrap: 'wrap' }}
         >
           <a

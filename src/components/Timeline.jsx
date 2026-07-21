@@ -37,9 +37,9 @@ export default function Timeline() {
         </motion.h2>
 
         {/* Timeline Path */}
-        <div className="liquid-glass" style={{ padding: '3rem', position: 'relative' }}>
+        <div className="liquid-glass timeline-container" style={{ padding: '3rem', position: 'relative' }}>
           {/* Vertical path line */}
-          <div style={{
+          <div className="timeline-line" style={{
             position: 'absolute', top: '4rem', bottom: '4rem', left: '3.35rem',
             width: '2px', background: 'rgba(255,255,255,0.1)'
           }} />
@@ -50,6 +50,7 @@ export default function Timeline() {
               initial={{ opacity: 0, x: -20 }}
               animate={inView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.2 + i * 0.1 }}
+              className="timeline-item"
               style={{
                 display: 'flex', alignItems: 'center', gap: '2rem',
                 marginBottom: i < schedule.length - 1 ? '2.5rem' : 0,
@@ -63,7 +64,7 @@ export default function Timeline() {
                 position: 'relative', zIndex: 2
               }} />
               
-              <div style={{
+              <div className="timeline-event-card" style={{
                 flex: 1,
                 display: 'flex', alignItems: 'center', gap: '1.5rem',
                 padding: '1.25rem 2rem',

@@ -71,9 +71,9 @@ export default function Tracks() {
         </motion.p>
 
         {/* Liquid Glass Bento Layout for Tracks */}
-        <div style={{
+        <div className="tracks-grid" style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
           gap: '2rem',
         }}>
           {tracks.map((track, i) => (

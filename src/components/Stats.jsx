@@ -62,6 +62,7 @@ export default function Stats() {
           {stats.map((stat, i) => (
             <div
               key={stat.label}
+              className="stats-item"
               style={{
                 flex: '1 1 200px',
                 padding: '3rem 2rem',

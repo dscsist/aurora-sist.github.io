@@ -169,6 +169,247 @@ a {
   background: rgba(255,255,255,0.4);
 }
 
+/* ── Mobile Responsive ──────────────────────────────────────── */
+
+/* ── Tablet (768px) ───────────────────────────────── */
+@media (max-width: 768px) {
+  .section-container {
+    padding: 0 1rem;
+  }
+
+  .section-label {
+    padding: 6px 16px;
+    font-size: 0.7rem;
+    gap: 6px;
+  }
+
+  .liquid-glass-3d,
+  .liquid-glass,
+  .glass-card {
+    border-radius: 20px;
+  }
+
+  .liquid-glass-3d::before {
+    border-radius: 20px 20px 0 0;
+  }
+
+  /* Hero */
+  .hero-content {
+    padding: 0 1rem !important;
+    padding-top: 2rem !important;
+  }
+
+  .hero-badge {
+    padding: 6px 12px !important;
+    gap: 6px !important;
+    font-size: 0.6rem !important;
+  }
+
+  .hero-badge img {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .hero-cta-group {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.75rem !important;
+  }
+
+  .hero-cta-group a {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    padding: 14px 32px !important;
+  }
+
+  /* About bento */
+  .about-bento-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .about-bento-grid > * {
+    width: 100% !important;
+  }
+
+  .about-bento-left {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .about-organizer {
+    padding: 2rem 1.5rem !important;
+    flex-direction: column !important;
+    text-align: center;
+    gap: 1.5rem !important;
+  }
+
+  .about-organizer-details {
+    margin-left: 0 !important;
+    justify-content: center;
+    gap: 2rem !important;
+  }
+
+  .about-organizer-details > div {
+    text-align: center !important;
+  }
+
+  /* Stats bar */
+  .stats-item {
+    flex-basis: calc(50% - 1rem) !important;
+    padding: 2rem 1rem !important;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  /* Timeline */
+  .timeline-container {
+    padding: 2rem 1.5rem !important;
+  }
+
+  .timeline-line {
+    left: 1.85rem !important;
+  }
+
+  .timeline-item {
+    gap: 1rem !important;
+  }
+
+  .timeline-event-card {
+    padding: 1rem 1.25rem !important;
+    gap: 1rem !important;
+  }
+
+  /* Tracks */
+  .tracks-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Speakers */
+  .speakers-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Prizes */
+  .prizes-podium {
+    flex-direction: column !important;
+    align-items: center !important;
+    min-height: auto !important;
+  }
+
+  .prize-card {
+    height: auto !important;
+    min-height: 200px;
+    max-width: 100% !important;
+    transform: none !important;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column !important;
+    text-align: center;
+    justify-content: center !important;
+  }
+
+  .footer-bottom > p {
+    text-align: center;
+  }
+
+  .footer-bottom > div {
+    justify-content: center;
+  }
+
+  /* Section padding reduction */
+  #about, #tracks, #timeline, #teams, #speakers, #prizes, #register, #faq {
+    padding: 5rem 0 !important;
+  }
+}
+
+/* ── Small Mobile (480px) ─────────────────────────── */
+@media (max-width: 480px) {
+  .section-container {
+    padding: 0 0.75rem;
+  }
+
+  .liquid-glass-3d,
+  .liquid-glass,
+  .glass-card {
+    border-radius: 16px;
+  }
+
+  .liquid-glass-3d::before {
+    border-radius: 16px 16px 0 0;
+  }
+
+  /* Hero small screen */
+  .hero-badge-text {
+    font-size: 0.55rem !important;
+  }
+
+  /* Stats go full width */
+  .stats-item {
+    flex-basis: 100% !important;
+  }
+
+  /* Timeline */
+  .timeline-container {
+    padding: 1.5rem 1rem !important;
+  }
+
+  .timeline-line {
+    left: 1.35rem !important;
+  }
+
+  .timeline-item {
+    gap: 0.75rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .timeline-event-card {
+    padding: 0.85rem 1rem !important;
+    gap: 0.75rem !important;
+    border-radius: 12px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  /* Tracks cards */
+  .tracks-grid .liquid-glass-3d {
+    padding: 1.5rem !important;
+  }
+
+  /* Prizes */
+  .prize-card {
+    padding: 1.5rem !important;
+    min-height: 180px;
+  }
+
+  /* FAQ */
+  #faq .liquid-glass-3d {
+    padding: 1rem !important;
+  }
+
+  /* Register */
+  #register .liquid-glass-3d {
+    padding: 2.5rem 1.5rem !important;
+  }
+
+  /* Section padding further reduction */
+  #about, #tracks, #timeline, #teams, #speakers, #prizes, #register, #faq {
+    padding: 3.5rem 0 !important;
+  }
+}
+
 @theme inline {
   --animate-aurora: aurora 60s linear infinite;
   
