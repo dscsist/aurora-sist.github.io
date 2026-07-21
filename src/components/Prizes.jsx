@@ -2,9 +2,9 @@ import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 
 const prizes = [
-  { place: 'Runner Up', amount: '₹15,000', icon: 'military_tech', color: '#c0c0c0', height: '280px', delay: 0.2 },
-  { place: 'Grand Prize', amount: '₹25,000', icon: 'trophy', color: '#FFD700', height: '340px', delay: 0.1, highlight: true },
-  { place: '2nd Runner Up', amount: '₹10,000', icon: 'military_tech', color: '#cd7f32', height: '250px', delay: 0.3 },
+  { place: 'Runner Up', amount: '₹4,000', icon: 'military_tech', color: '#c0c0c0', height: '280px', delay: 0.2 },
+  { place: 'Grand Prize', amount: '₹8,000', icon: 'trophy', color: '#FFD700', height: '340px', delay: 0.1, highlight: true },
+  { place: '2nd Runner Up', amount: '₹2,000', icon: 'military_tech', color: '#cd7f32', height: '250px', delay: 0.3 },
 ];
 
 export default function Prizes() {
