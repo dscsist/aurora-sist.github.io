@@ -33,7 +33,7 @@ export default function Prizes() {
           Glory and <span className="google-gradient-bg" style={{ WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Prizes</span>
         </motion.h2>
 
-        <div style={{
+        <div className="prizes-podium" style={{
           display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'flex-end', gap: '1.5rem',
           minHeight: '400px'
         }}>
@@ -43,7 +43,7 @@ export default function Prizes() {
               initial={{ opacity: 0, y: 40 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.7, delay: prize.delay, ease: "easeOut" }}
-              className="liquid-glass-3d"
+              className="liquid-glass-3d prize-card"
               style={{
                 height: prize.height,
                 width: '100%', maxWidth: '280px',

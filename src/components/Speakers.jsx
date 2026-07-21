@@ -56,9 +56,9 @@ export default function Speakers() {
           Gain insights from experts who are shaping the future of AI.
         </motion.p>
 
-        <div style={{
+        <div className="speakers-grid" style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
           gap: '2rem',
         }}>
           {speakers.map((speaker, i) => (

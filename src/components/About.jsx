@@ -53,7 +53,7 @@ export default function About() {
         </motion.p>
 
         {/* 3D Liquid Glass Bento Layout instead of generic cards */}
-        <div style={{
+        <div className="about-bento-grid" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(12, 1fr)',
           gap: '1.5rem',
@@ -94,7 +94,7 @@ export default function About() {
           {/* Left Sub Block */}
           <motion.div
             variants={fadeUp} custom={4} initial="hidden" animate={inView ? 'visible' : 'hidden'}
-            className="liquid-glass-3d"
+            className="liquid-glass-3d about-bento-left"
             style={{
               gridColumn: '1 / span 7',
               padding: '2.5rem',
@@ -121,7 +121,7 @@ export default function About() {
           {/* Right Sub Block */}
           <motion.div
             variants={fadeUp} custom={5} initial="hidden" animate={inView ? 'visible' : 'hidden'}
-            className="liquid-glass-3d"
+            className="liquid-glass-3d about-bento-right"
             style={{
               gridColumn: '8 / span 5',
               padding: '2.5rem',
@@ -143,7 +143,7 @@ export default function About() {
         {/* Organizer Info (Also upgraded to liquid glass) */}
         <motion.div
           variants={fadeUp} custom={6} initial="hidden" animate={inView ? 'visible' : 'hidden'}
-          className="liquid-glass-3d"
+          className="liquid-glass-3d about-organizer"
           style={{
             padding: '2.5rem 3rem',
             display: 'flex', alignItems: 'center', gap: '2rem', flexWrap: 'wrap',
@@ -164,7 +164,7 @@ export default function About() {
               <div style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.95rem' }}>Sathyabama Institute of Science and Technology</div>
             </div>
           </div>
-          <div style={{ marginLeft: 'auto', display: 'flex', gap: '3rem', flexWrap: 'wrap' }}>
+          <div className="about-organizer-details" style={{ marginLeft: 'auto', display: 'flex', gap: '3rem', flexWrap: 'wrap' }}>
             {[
               { label: 'Department', value: 'School of Computing' },
               { label: 'Accreditation', value: 'NAAC A++' },
