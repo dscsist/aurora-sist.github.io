@@ -33,9 +33,9 @@ function CountUp({ target, suffix = '', prefix = '' }) {
 
 const stats = [
   { icon: 'groups', value: 20, suffix: '', label: 'Teams', desc: 'Carefully Selected' },
-  { icon: 'person', value: 100, suffix: '+', label: 'Participants', desc: 'Top Talent' },
-  { icon: 'schedule', value: 6, suffix: 'h', label: 'Duration', desc: '9:00 AM - 3:15 PM' },
-  { icon: 'emoji_events', value: 8000, prefix: '₹', suffix: '+', label: 'Prize Pool', desc: 'For Innovations' },
+  { icon: 'category', value: 5, suffix: '', label: 'Tracks', desc: 'Challenge Categories' },
+  { icon: 'schedule', value: 6, suffix: 'h', label: 'Duration', desc: '9:00 AM - 3:00 PM' },
+  { icon: 'emoji_events', value: 14000, prefix: '₹', suffix: '', label: 'Prize Pool', desc: 'For Innovations' },
 ];
 
 export default function Stats() {
