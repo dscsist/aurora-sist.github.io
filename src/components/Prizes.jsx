@@ -2,9 +2,9 @@ import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 
 const prizes = [
-  { place: 'Runner Up', amount: '₹15,000', icon: 'military_tech', color: '#c0c0c0', height: '280px', delay: 0.2 },
-  { place: 'Grand Prize', amount: '₹25,000', icon: 'trophy', color: '#FFD700', height: '340px', delay: 0.1, highlight: true },
-  { place: '2nd Runner Up', amount: '₹10,000', icon: 'military_tech', color: '#cd7f32', height: '250px', delay: 0.3 },
+  { place: 'Second Prize', amount: '₹4,000', icon: 'military_tech', color: '#c0c0c0', height: '280px', delay: 0.2 },
+  { place: 'First Prize', amount: '₹8,000', icon: 'trophy', color: '#FFD700', height: '340px', delay: 0.1, highlight: true },
+  { place: 'Third Prize', amount: '₹2,000', icon: 'military_tech', color: '#cd7f32', height: '250px', delay: 0.3 },
 ];
 
 export default function Prizes() {
@@ -43,7 +43,7 @@ export default function Prizes() {
               initial={{ opacity: 0, y: 40 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.7, delay: prize.delay, ease: "easeOut" }}
-              className="liquid-glass-3d"
+              className={`liquid-glass-3d prize-card${prize.highlight ? ' prize-highlight' : ''}`}
               style={{
                 height: prize.height,
                 width: '100%', maxWidth: '280px',

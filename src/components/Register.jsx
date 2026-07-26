@@ -38,11 +38,12 @@ export default function Register() {
           </h2>
           
           <p style={{ fontSize: '1.1rem', color: 'rgba(255,255,255,0.7)', marginBottom: '3rem', maxWidth: '500px' }}>
-            Secure your spot at Aurora '26. The 6-hour AI sprint awaits. Registration is free but seats are strictly limited.
+            Secure your spot at Aurora '26. Only 20 teams will be shortlisted — seats are strictly limited.
           </p>
           
           <a
             href="#"
+            className="register-cta-btn"
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '12px',
               padding: '20px 56px',
@@ -63,7 +64,7 @@ export default function Register() {
           </a>
           
           <div style={{ marginTop: '2rem', fontSize: '0.85rem', color: 'rgba(255,255,255,0.4)', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-            Registration closes August 2026
+            Aurora '26 · 31st July 2026
           </div>
         </motion.div>
       </div>

@@ -13,26 +13,32 @@ const tracks = [
   {
     icon: 'health_and_safety',
     title: 'AI in Healthcare',
-    desc: 'Build AI tools for diagnostics, mental health support, rural healthcare access, drug discovery, and patient care optimization.',
+    desc: 'Improve healthcare accessibility, diagnostics, patient care, medical imaging, mental health, rural healthcare, drug discovery, and public health.',
     tags: ['Medical AI', 'Diagnostics', 'Mental Health'],
   },
   {
     icon: 'school',
     title: 'AI in Education',
-    desc: 'Personalized learning experiences, accessibility tools, language barriers, teacher support systems, and adaptive curricula.',
+    desc: 'Personalized learning, accessibility, multilingual education, AI tutors, teacher support, career guidance, and adaptive learning.',
     tags: ['EdTech', 'Personalization', 'Accessibility'],
   },
   {
     icon: 'eco',
-    title: 'AI & Climate',
-    desc: 'Tackle climate change with AI-powered solutions for energy efficiency, disaster prediction, carbon tracking, and sustainability.',
+    title: 'AI for Climate & Sustainability',
+    desc: 'Tackle climate change through sustainability, smart agriculture, disaster prediction, energy optimization, carbon tracking, waste management, and environmental monitoring.',
     tags: ['Climate', 'Sustainability', 'Energy'],
   },
   {
     icon: 'accessibility_new',
-    title: 'AI for Inclusion',
-    desc: 'Create AI solutions that bridge the digital divide — assistive technology, language translation, economic empowerment.',
+    title: 'AI for Inclusion & Social Impact',
+    desc: 'Improve accessibility, assistive technology, language translation, financial inclusion, digital accessibility, public services, and community empowerment.',
     tags: ['Inclusion', 'Assistive Tech', 'Language AI'],
+  },
+  {
+    icon: 'lightbulb',
+    title: 'Open Innovation',
+    desc: "Have an impactful AI idea that doesn't fit the above categories? Submit it under Open Innovation, provided it addresses a meaningful real-world problem.",
+    tags: ['Open Track', 'Any Domain'],
   },
 ];
 
@@ -67,11 +73,11 @@ export default function Tracks() {
           transition={{ duration: 0.6, delay: 0.2 }}
           style={{ textAlign: 'center', color: 'rgba(255,255,255,0.55)', fontSize: '1.05rem', maxWidth: '560px', margin: '0 auto 4rem' }}
         >
-          Four tracks, one mission — use AI to create meaningful impact
+          Five tracks, one mission — use AI to create meaningful impact
         </motion.p>
 
         {/* Liquid Glass Bento Layout for Tracks */}
-        <div style={{
+        <div className="tracks-grid" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
           gap: '2rem',

@@ -94,7 +94,7 @@ export default function About() {
           {/* Left Sub Block */}
           <motion.div
             variants={fadeUp} custom={4} initial="hidden" animate={inView ? 'visible' : 'hidden'}
-            className="liquid-glass-3d"
+            className="liquid-glass-3d about-subblock"
             style={{
               gridColumn: '1 / span 7',
               padding: '2.5rem',
@@ -121,7 +121,7 @@ export default function About() {
           {/* Right Sub Block */}
           <motion.div
             variants={fadeUp} custom={5} initial="hidden" animate={inView ? 'visible' : 'hidden'}
-            className="liquid-glass-3d"
+            className="liquid-glass-3d about-subblock"
             style={{
               gridColumn: '8 / span 5',
               padding: '2.5rem',
@@ -135,7 +135,7 @@ export default function About() {
                <h3 style={{ fontSize: '1.4rem', fontWeight: 700 }}>Venue</h3>
              </div>
              <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.95rem' }}>
-                Hosted at Sathyabama Institute of Science and Technology — Chennai's premier tech institution.
+                AI Supercomputing Lab, SCAS — Sathyabama Institute of Science and Technology, Chennai.
              </p>
           </motion.div>
         </div>
@@ -160,13 +160,13 @@ export default function About() {
             </svg>
             <div>
               <div style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.15em', color: '#4285F4', textTransform: 'uppercase', marginBottom: '4px' }}>Organized by</div>
-              <div style={{ fontWeight: 800, fontSize: '1.2rem', color: '#fff' }}>Google Developer Student Club</div>
-              <div style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.95rem' }}>Sathyabama Institute of Science and Technology</div>
+              <div style={{ fontWeight: 800, fontSize: '1.2rem', color: '#fff' }}>Developer Student Club</div>
+              <div style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.95rem' }}>Student Development Cell, Sathyabama Institute of Science and Technology</div>
             </div>
           </div>
           <div style={{ marginLeft: 'auto', display: 'flex', gap: '3rem', flexWrap: 'wrap' }}>
             {[
-              { label: 'Department', value: 'School of Computing' },
+              { label: 'Department', value: 'Computer Science & Engineering' },
               { label: 'Accreditation', value: 'NAAC A++' },
             ].map(item => (
               <div key={item.label} style={{ textAlign: 'right' }}>

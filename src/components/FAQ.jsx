@@ -3,20 +3,44 @@ import { motion, AnimatePresence, useInView } from 'framer-motion';
 
 const faqs = [
   {
-    q: 'What is the team size limit?',
-    a: 'Each team must consist of exactly 5 members. We encourage cross-disciplinary teams!',
+    q: 'What is Aurora \'26?',
+    a: 'An AI for Good Hackathon organized by the Developer Student Club, Sathyabama, bringing together students to build impactful AI-powered solutions for real-world challenges.',
   },
   {
-    q: 'Are there any registration fees?',
-    a: 'No, registration is completely free! We believe in equal opportunity for all talented builders.',
+    q: 'Who can participate?',
+    a: 'Any student of Sathyabama Institute of Science and Technology, from any department. Interdisciplinary teams are highly encouraged.',
   },
   {
-    q: 'Will hardware be provided?',
-    a: 'You must bring your own laptops and chargers. We provide high-speed WiFi, food, and power outlets.',
+    q: 'What is the team size?',
+    a: 'Each team must have a minimum of 3 members and a maximum of 5.',
+  },
+  {
+    q: 'What are the challenge tracks?',
+    a: 'AI in Healthcare, AI in Education, AI for Climate & Sustainability, AI for Inclusion & Social Impact, and Open Innovation.',
+  },
+  {
+    q: 'What are the project requirements?',
+    a: 'Projects must be AI-powered, pre-built, and fully functional before the event. Ideas, presentations, mockups, wireframes, and partial prototypes will not be considered for judging.',
+  },
+  {
+    q: 'How are teams selected?',
+    a: 'Only 20 teams will be shortlisted, based on innovation, technical quality, project readiness, and relevance to the chosen track.',
+  },
+  {
+    q: 'What is the judging criteria?',
+    a: 'Innovation, AI implementation, technical complexity, real-world impact, user experience, quality of demonstration, scalability, and presentation.',
+  },
+  {
+    q: 'What should we bring?',
+    a: 'Laptops, hardware components, chargers, power adapters, extension boards, and an internet backup such as a mobile hotspot.',
+  },
+  {
+    q: 'Is internet guaranteed at the venue?',
+    a: 'No. Connectivity is not guaranteed throughout the event, so teams should carry their own internet backup.',
   },
   {
     q: 'Can I participate remotely?',
-    a: 'No, this is a fully offline event held at Sathyabama Institute of Science and Technology.',
+    a: 'No, Aurora \'26 is a fully offline event held at the AI Supercomputing Lab, SCAS, Sathyabama Institute of Science and Technology.',
   },
 ];
 
