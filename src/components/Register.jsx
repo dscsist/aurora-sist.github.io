@@ -42,7 +42,9 @@ export default function Register() {
           </p>
           
           <a
-            href="#"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSe3qQnsvLuDy7x7sIqes4LXEnaKxvuWfDZmOJDb9-gs2nXmzA/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
             className="register-cta-btn"
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '12px',
