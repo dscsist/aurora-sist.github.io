@@ -37,12 +37,14 @@ export default function Register() {
             <span className="google-gradient-bg" style={{ WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Future?</span>
           </h2>
           
-          <p style={{ fontSize: '1.1rem', color: 'rgba(255,255,255,0.7)', marginBottom: '3rem', maxWidth: '500px' }}>
-            Secure your spot at Aurora '26. The 6-hour AI sprint awaits. Registration is free but seats are strictly limited.
+           <p style={{ fontSize: '1.1rem', color: 'rgba(255,255,255,0.7)', marginBottom: '3rem', maxWidth: '500px' }}>
+            Secure your spot at Aurora '26. Only 20 teams will be shortlisted — seats are strictly limited.
           </p>
           
           <a
-            href="#"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSe3qQnsvLuDy7x7sIqes4LXEnaKxvuWfDZmOJDb9-gs2nXmzA/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '12px',
               padding: '20px 56px',
