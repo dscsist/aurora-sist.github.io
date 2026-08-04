@@ -36,8 +36,7 @@ export default function Register() {
             Ready to Build the <br />
             <span className="google-gradient-bg" style={{ WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Future?</span>
           </h2>
-          
-           <p style={{ fontSize: '1.1rem', color: 'rgba(255,255,255,0.7)', marginBottom: '3rem', maxWidth: '500px' }}>
+          <p style={{ fontSize: '1.1rem', color: 'rgba(255,255,255,0.7)', marginBottom: '3rem', maxWidth: '500px' }}>
             Secure your spot at Aurora '26. Only 20 teams will be shortlisted — seats are strictly limited.
           </p>
           
@@ -45,6 +44,7 @@ export default function Register() {
             href="https://docs.google.com/forms/d/e/1FAIpQLSe3qQnsvLuDy7x7sIqes4LXEnaKxvuWfDZmOJDb9-gs2nXmzA/viewform"
             target="_blank"
             rel="noopener noreferrer"
+            className="register-cta-btn"
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '12px',
               padding: '20px 56px',
@@ -65,7 +65,7 @@ export default function Register() {
           </a>
           
           <div style={{ marginTop: '2rem', fontSize: '0.85rem', color: 'rgba(255,255,255,0.4)', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-            Registration closes August 2026
+            Aurora '26 · 31st July 2026
           </div>
         </motion.div>
       </div>

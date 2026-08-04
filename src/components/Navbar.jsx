@@ -37,7 +37,7 @@ export default function Navbar() {
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         {/* Logo */}
         <a href="#home" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
-          <img src="/gdsc-logo.png" alt="GDSC Logo" style={{ width: '64px', height: '64px', objectFit: 'contain', imageRendering: '-webkit-optimize-contrast', imageRendering: 'crisp-edges' }} />
+          <img src="/gdsc-logo-trimmed.png" alt="Developer Student Club Logo" className="navbar-logo-img" style={{ height: '32px', width: 'auto', display: 'block' }} />
           <div>
             <div style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800, fontSize: '1.1rem', letterSpacing: '-0.02em', background: 'linear-gradient(135deg, #ffffff, #64B5F6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text', lineHeight: 1.1 }}>
               AURORA '26

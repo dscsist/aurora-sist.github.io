@@ -117,14 +117,14 @@ export default function Hero() {
           style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', marginBottom: '2.5rem' }}
         >
           <div className="liquid-glass-3d" style={{
-            display: 'inline-flex', alignItems: 'center', gap: '8px',
-            padding: '6px 16px',
+            display: 'inline-flex', alignItems: 'center', gap: '6px',
+            padding: '6px 14px',
             borderRadius: '9999px',
             fontSize: '0.7rem', fontWeight: 700, letterSpacing: '0.1em',
             color: 'rgba(255,255,255,0.85)',
             textTransform: 'uppercase'
           }}>
-            <img src="/gdsc-logo.png" alt="GDSC Logo" style={{ width: '48px', height: '48px', objectFit: 'contain', imageRendering: '-webkit-optimize-contrast', imageRendering: 'crisp-edges' }} />
+            <img src="/gdsc-logo-trimmed.png" alt="Developer Student Club Logo" className="hero-logo-img" style={{ height: '18px', width: 'auto', display: 'block' }} />
             Developer Student Club • Sathyabama
           </div>
         </motion.div>
@@ -141,7 +141,7 @@ export default function Hero() {
           </div>
 
           <div style={{ position: 'relative', display: 'inline-flex', flexDirection: 'column', alignItems: 'stretch', width: 'fit-content', maxWidth: '100%', margin: '0 auto' }}>
-            <h1 style={{
+            <h1 className="hero-title" style={{
               fontSize: 'clamp(3.5rem, 10vw, 8rem)',
               fontWeight: 900,
               letterSpacing: '-0.04em',
